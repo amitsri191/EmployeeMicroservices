@@ -1,0 +1,25 @@
+Server:
+  port: 8082
+
+spring:
+  application:
+    name: EMPLOYEE
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/youtube
+    username: root
+    password: 7007119868
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
